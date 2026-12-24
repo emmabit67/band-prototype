@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Raksha Band</title>
+<meta name="claude:search" content="Interactive 3D product page for the Raksha Band, a round black watch-like SOS button on a cloth strap. Turn the watch, split it into its components in a row, and click one to zoom in and read what it is and does. Also has specifications and a step-by-step how to use. Exploded view, product viewer.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#dfe1dd">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="3D model of the Raksha Band. Drag to turn it."></canvas>
+<div id="labels" aria-hidden="true"></div>
+<div id="page">
+  <header>
+    <a id="brand" href="#watch">Raksha Band</a>
+    <nav aria-label="Pages">
+      <a href="#watch">Watch</a><a href="#components">Components</a><a href="#specifications">Specifications</a><a href="#how-to-use">How to use</a>
+    </nav>
+  </header>
+  <aside>
+    <h2>Components</h2>
+    <ul id="list"></ul>
+  </aside>
+  <div id="stage">
+    <button id="prev" class="arrow" aria-label="Previous component"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4m6-6-6 6 6 6"/></svg></button>
+    <button id="next" class="arrow" aria-label="Next component"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button>
+    <p id="hint"></p>
+  </div>
+  <main id="panel" tabindex="-1" aria-live="polite"></main>
+  <footer>Design concept. Not built or tested yet.</footer>
+</div>
+<script src="lib/three.js"></script>
+<script src="parts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
